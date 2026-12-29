@@ -14,7 +14,7 @@ The ultimate goal is to develop TRA into a fully featured netcode specifically t
 
 ## 🚧 Current Development Status
 
-Current step: implementation of a snapshot system. 
+The project has been archived.
 
 ---
 
